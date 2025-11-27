@@ -1,0 +1,105 @@
+# File dasar Unity
+# ==============
+# Diambil dari https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+# Kunci untuk IDE/Editor
+# ----------------------
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.jsl
+*.dsn
+*.devkit
+*.user
+*.userprefs
+*.gml
+*.gz
+
+# Build
+# -----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Visual Studio Code
+# ------------------
+.vscode/
+
+# Package Manager
+# ---------------
+/Assets/ScopedRegistry.json
+/Packages/manifest.json
+/Packages/lock
+/Packages/project-settings.json
+
+# Pengaturan Game Spesifik/Lokal Anda
+# ===================================
+# Ini akan mencegah pengaturan yang spesifik untuk lingkungan lokal Anda
+# atau pengaturan yang sering berubah (seperti input map, editor layout, dll.)
+# agar tidak masuk ke repositori.
+
+# Folder ProjectSettings/
+# -----------------------
+# Kecualikan semua file di ProjectSettings/ kecuali yang Anda yakini
+# harus dibagikan dengan tim (misalnya, TagManager.asset, InputManager.asset)
+
+# Biasanya, Anda ingin mengecualikan file berikut yang termasuk "Game Settings" lokal:
+/[Pp]roject[Ss]ettings/DynamicsManager.asset
+/[Pp]roject[Ss]ettings/EditorBuildSettings.asset
+/[Pp]roject[Ss]ettings/EditorSettings.asset
+/[Pp]roject[Ss]ettings/GraphicsSettings.asset
+/[Pp]roject[Ss]ettings/InputManager.asset
+/[Pp]roject[Ss]ettings/NavMeshAreas.asset
+/[Pp]roject[Ss]ettings/Physics2DSettings.asset
+/[Pp]roject[Ss]ettings/ProjectSettings.asset
+/[Pp]roject[Ss]ettings/TimeManager.asset
+/[Pp]roject[Ss]ettings/VFXManager.asset
+/[Pp]roject[Ss]ettings/UserSettings.asset
+/[Pp]roject[Ss]ettings/PackageManagerSettings.asset
+/[Pp]roject[Ss]ettings/PresetManager.asset
+/[Pp]roject[Ss]ettings/QualitySettings.asset
+/[Pp]roject[Ss]ettings/RenderPipelineGlobalSettings.asset
+/[Pp]roject[Ss]ettings/VersionControlSettings.asset
+
+# **CATATAN PENTING mengenai ProjectSettings:**
+# Unity sering menyimpan "Game Settings" yang penting untuk semua orang di tim
+# di dalam folder **ProjectSettings/**. Jika Anda ingin semua pengaturan
+# (termasuk Tag, Layer, Input Manager) dibagikan, **HAPUS** semua baris
+# yang dimulai dengan `/[Pp]roject[Ss]ettings/` di atas.
+#
+# Untuk menjaga "Game Settings" yang **paling penting** tetap ter-*track*
+# sambil mengecualikan pengaturan lokal lainnya, Anda bisa membiarkan
+# **semua** file `.asset` di `ProjectSettings/` ter-*track* dan hanya
+# menambahkan baris ini untuk mengecualikan hal-hal yang benar-benar lokal:
+#
+# **Alternatif yang lebih aman (JIKA Anda ingin berbagi sebagian besar Pengaturan Game):**
+# * .DS_Store
+# * .vs
+# * /UserSettings/
+# * /.idea/
+# * /Library/
+# * /Temp/
+# * /Builds/
+# * /Logs/
+
+# Lain-lain
+# --------
+*.pdb
+*.pidb
+*.booproj
+*.meta.orig
+
+# MacOS
+# -----
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# Windows
+# -------
+Thumbs.db
